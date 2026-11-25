@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 进化台账属于这台机器的使用记录，不随包分发；backlog.md 是 report 的生成物
+evolution/signals.jsonl
+evolution/signals.jsonl.lock
+evolution/backlog.md
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

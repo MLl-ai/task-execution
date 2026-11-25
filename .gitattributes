@@ -1,0 +1,2 @@
+# 这个包的文档和脚本都用 LF：Windows 上默认的 CRLF 转换会让跨平台 diff 全是噪音
+* text=auto eol=lf
