@@ -581,7 +581,7 @@ def main(argv=None):
     p = sub.add_parser("show", help="一个候选的全部证据与闭环记录")
     p.add_argument("cid")
     p.set_defaults(fn=cmd_show)
-    p = sub.add_parser("resolve", help="闭环一个候选（追加记录；再出现新证据会重新打开）")
+    p = sub.add_parser("resolve", help="闭环一个候选（追加记录；之后再出现新证据会标成复发）")
     p.add_argument("--cid", required=True)
     p.add_argument("--note", required=True, help="改了什么，或为什么不改")
     p.add_argument("--version", help="改动落在哪个版本")
